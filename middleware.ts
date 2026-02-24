@@ -36,6 +36,7 @@ export function middleware(req: NextRequest)
     const requestHeaders = new Headers(req.headers);
     requestHeaders.set("userId", decoded.userId);
 
+    console.log("I have changed this in div branch");
     return NextResponse.next({
       request: 
       {
