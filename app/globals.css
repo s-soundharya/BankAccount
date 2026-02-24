@@ -1,0 +1,367 @@
+@import "tailwindcss";
+
+:root 
+{
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body
+ {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #8b8aee, #20B2AA);
+}
+
+header
+ {
+  background-color: #f74e4e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.footer 
+{
+  background-color: #4020b2;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+body 
+{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main 
+{
+  flex: 1;
+}
+
+.container 
+{
+  width: 420px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title
+ {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+.input 
+ {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #000;
+}
+.nominee-input 
+{
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #000;
+}
+.button 
+ {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+.button:hover 
+{
+  opacity: 0.85;
+}
+.button.next
+{
+  background-color: #274BCC;
+}
+.button.previous 
+{
+  background-color: #E0115F;
+}
+.button.add
+{
+  background-color: #f73568;
+}
+.delete-btn 
+{
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.delete-btn:hover 
+{
+  opacity: 0.85;
+}
+.nominee-list
+{
+  margin-top: 15px;
+}
+.nominee-item
+{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.nav-buttons
+{
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.error
+{
+  color: red;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.index
+{
+  text-align: center;
+  margin-top: 120px;
+}
+.indextitle
+{
+  color: white;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+.center-buttons
+ {
+  display: flex;
+  justify-content: center;   
+  gap: 20px;                 
+}
+.user-box 
+{
+  background-color: #f0f8ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 2px solid #274BCC;
+}
+.nominee-box
+ {
+  background-color: #ffffff;
+  border: 2px solid #20B2AA;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.nominee-box:hover 
+{
+  background-color: #f9f9f9;
+}
+.nominee-name
+{
+  font-weight: bold;
+  font-size: 16px;
+}
+.access-section 
+{
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.login-container 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-box
+ {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.login-title 
+{
+  margin-bottom: 20px;
+  color: #274BCC;
+}
+.login-form 
+{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.login-input
+ {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.login-input:focus 
+{
+  outline: none;
+  border-color: #274BCC;
+}
+.login-button 
+{
+  padding: 10px;
+  background-color: #20B2AA;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.login-button:hover
+ {
+  background-color: #1b9e96;
+ }
+.login-message
+ {
+  margin-top: 15px;
+  font-weight: bold;
+  color: red;
+}
+.uddashboard 
+{
+  padding: 40px;
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+.udtitle 
+{
+  text-align: center;
+  margin-bottom: 30px;
+}
+.udlogoutbtn 
+{
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  padding: 8px 16px;
+  background-color: #e53935;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.udlogoutbtn:hover 
+{
+  background-color: #c62828;
+}
+.uduserbox,
+.udnomineebox 
+ {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  background-color: #f9fbff;
+  width: 35%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+ }
+.udnomineeitem
+ {
+  margin-bottom: 15px;
+}
+.udnomineename 
+{
+  font-weight: 600;
+  cursor: pointer;
+  color: #1976d2;
+}
+.udnomineename:hover 
+{
+  text-decoration: underline;
+}
+.udnomineedetails 
+{
+  margin-top: 10px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.udsavebtn 
+{
+  width: 100px;
+  padding: 6px 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.udsavebtn:hover 
+{
+  background-color: #0d47a1;
+}
+
+.user-header 
+{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-upload 
+{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid #4f46e5;
+  transition: 0.3s;
+}
+
+.profile-upload:hover 
+{
+  transform: scale(1.05);
+}
+
+.profile-image 
+{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plus-icon 
+{
+  font-size: 30px;
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+.hidden-input
+ {
+  display: none;
+}
